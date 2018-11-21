@@ -1,0 +1,1 @@
+https://vignette.wikia.nocookie.net/onepiece/images/3/3d/Pose_inicial_del_Gear_Second.png/revision/latest?cb=20170118174835&path-prefix=es
